@@ -1,0 +1,2436 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="keywords" content="" />
+  <meta name="description" content="" />
+  <meta name="author" content="" />
+  <link rel="shortcut icon" href="images/logo.png" type="">
+
+  <title> Mavera Pharma - Products </title>
+
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+
+  <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css" integrity="sha512-CruCP+TD3yXzlvvijET8wV5WxxEh5H8P4cmz0RFbKK6FlZ2sYl3AEsKlLPHbniXKSrDdFewhbmBK5skbdsASbQ==" crossorigin="anonymous" />
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/responsive.css" rel="stylesheet" />
+
+  <style>
+    /* 1. Container Kartu */
+    .box {
+      border-radius: 30px; /* Sudut membulat keseluruhan kartu */
+      overflow: hidden;
+      background-color: #f4f4f4; /* Warna latar belakang bagian atas (gambar) */
+      margin-bottom: 30px;
+      position: relative;
+      border: none;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    /* 2. Area Gambar */
+    .img-box {
+      background-color: #f4f4f4; /* Sama dengan container */
+      height: 240px; /* Tinggi area gambar */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .img-box img {
+      max-height: 100%;
+      max-width: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      /* Efek bayangan drop shadow pada botol obat */
+      filter: drop-shadow(0 10px 10px rgba(0,0,0,0.1)); 
+    }
+
+    /* 3. Area Detail (Hitam) dengan LENGKUNGAN */
+    .detail-box {
+      background-color: #1d2228; /* Warna gelap sesuai foto */
+      color: white;
+      
+      
+      
+      padding: 30px 25px 25px 30px; /* Atur padding agar tulisan pas */
+      position: relative;
+      z-index: 2;
+      min-height: 280px; /* Tinggi minimum agar kartu seragam */
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    /* Judul Obat */
+    .detail-box h5 {
+      font-size: 20px;
+      font-weight: 700; /* Bold */
+      margin-bottom: 2px;
+      color: #ffffff;
+    }
+
+    /* Kandungan Obat (Subtitle) */
+    .detail-box small {
+      font-size: 14px;
+      color: #b0b0b0; /* Abu-abu terang */
+      font-weight: 400;
+      display: block;
+      margin-bottom: 15px;
+    }
+
+    /* Deskripsi */
+    .detail-box p {
+      font-size: 13px;
+      line-height: 1.5;
+      color: #e0e0e0;
+      margin-bottom: 20px;
+      font-weight: 300;
+    }
+
+    /* Bagian Bawah (Harga & Tombol) */
+    .options {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end; /* Align bottom */
+      margin-top: auto;
+    }
+
+    .options h6 {
+      font-size: 20px;
+      font-weight: 600;
+      color: white;
+      margin-bottom: 5px;
+    }
+
+    /* Tombol Keranjang Kuning */
+    .cart_btn {
+      background-color: #ffc107; /* Warna kuning */
+      color: #ffffff;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+      transition: all 0.3s;
+      border: none;
+    }
+
+    .cart_btn:hover {
+      background-color: #e0a800;
+      color: white;
+      transform: scale(1.1);
+    }
+
+    .cart_btn i {
+      font-size: 18px;
+    }
+
+  </style>
+</head>
+
+<body class="sub_page">
+
+  <div class="hero_area">
+    <div class="bg-box">
+      <img src="images/hero-bg.jpg" alt="">
+    </div>
+    <header class="header_section">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container ">
+          <a class="navbar-brand" href="index.html">
+            <img src="images/logo.png" alt="" width="50">
+            <span>
+                Mavera Pharma
+            </span>
+          </a>
+
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class=""> </span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav  mx-auto ">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+              <li class="nav-item active">
+                <a class="nav-link" href="product.html">Product <span class="sr-only">(current)</span></a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="contact.html">Contact</a>
+              </li>
+            </ul>
+            <div class="user_option">
+              <a href="" class="user_link">
+                <i class="fa fa-user" aria-hidden="true"></i>
+              </a>
+              <a class="cart_link" href="#">
+                <i class="fa fa-shopping-cart" style="color: white; font-size: 20px;"></i>
+              </a>
+              <form class="form-inline">
+                <button class="btn  my-2 my-sm-0 nav_search-btn" type="submit">
+                  <i class="fa fa-search" aria-hidden="true"></i>
+                </button>
+              </form>
+              <a href="" class="order_online">
+                Order Online
+              </a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+    </div>
+
+  <section class="food_section layout_padding">
+    <div class="container">
+      <div class="heading_container heading_center">
+        <h2>
+          Our Products
+        </h2>
+      </div>
+
+      <ul class="filters_menu">
+        <li class="active" data-filter="*">All</li>
+        <li data-filter=".infus">Infus Hipertonis</li>
+        <li data-filter=".injeksi">Injeksi</li>
+        <li data-filter=".tetes">Tetes Mata</li>
+        <li data-filter=".tablet">Tablet</li>
+        <li data-filter=".kapsul">Kapsul</li>
+        <li data-filter=".sirup">Sirup</li>
+        <li data-filter=".kaplet">Kaplet</li>
+        <li data-filter=".gel">Gel</li>
+        <li data-filter=".serbuk">Serbuk Injeksi</li>
+        <li data-filter=".injeksiterekonstitusi">Injeksi Multiple Dose Terekonstitusi</li>
+        <li data-filter=".salep">Salep</li>
+        <li data-filter=".krim">Krim</li>
+        <li data-filter=".suspensi">Suspensi</li>
+        <li data-filter=".bedak">Bedak Steril</li>
+        <li data-filter=".mata">Salep Mata</li>
+        <li data-filter=".intranasal">Intranasal</li>
+      </ul>
+
+      <div class="filters-content">
+        <div class="row grid">
+          
+          <div class="col-sm-6 col-lg-4 all krim">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/azelaminenbg.png" alt="Azelamine">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Azelamine</h5>
+                    <small>Azelaic Acid Cream 20%</small>
+                    <p>
+                        untuk mengontrol jerawat sekaligus anti-inflamasi untuk mengurangi kemerahan dan peradangan, memudarkan flek hitam dan bekas jerawat (PIH), menghasilkan kulit yang lebih jernih dan warna yang merata.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 47.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all krim">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/salycinbg.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Salicin</h5>
+                    <small>Salicylic Acid 6%</small>
+                    <p>
+                      untuk mengatasi berbagai kondisi kulit, seperti jerawat, psoriasis, dan kutil, melalui mekanisme pendorong eksfoliasi dan pereduksi inflamasi (peradangan).
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 25.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all krim">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/cortinexbg.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Cortinex</h5>
+                    <small>Hydrocortisone Acetate 1%</small>
+                    <p>
+                      untuk meredakan gejala peradangan, gatal, kemerahan, dan bengkak akibat eksim (dermatitis), alergi kulit, atau iritasi ringan.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 10.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all krim">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/mycoderma.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Mycoderma</h5>
+                    <small>Ketoconazole 2%</small>
+                    <p>
+                      antijamur topikal yang digunakan untuk mengobati infeksi kulit seperti kurap (tinea), panu (tinea versicolor), dan kandidiasis kulit.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 22.500</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all krim">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/dermycin.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Dermycin</h5>
+                    <small>Erythromycin 2%</small>
+                    <p>
+                      antibiotik topikal yang secara khusus diformulasikan untuk mengobati jerawat dengan cara menekan pertumbuhan bakteri C. acnes pada permukaan kulit.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 45.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all salep">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/bactosoothe.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Bactosoothe</h5>
+                    <small>Neomycin Sulfate & Bacitracin</small>
+                    <p>
+                      antibiotik topikal yang digunakan untuk mencegah dan mengobati infeksi kulit ringan yang disebabkan oleh bakteri, seperti pada luka potong atau gores.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 22.500</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all salep">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/gentazol.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Gentazol</h5>
+                    <small>Gentamicin Sulfate 0.1%</small>
+                    <p>
+                      antibiotik topikal spektrum luas yang diformulasikan untuk mengobati infeksi kulit yang disebabkan oleh bakteri, seperti impetigo dan folikulitis.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 20.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all salep">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/micosol.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Micosol</h5>
+                    <small>Miconazole 2%</small>
+                    <p>
+                      obat antijamur topikal yang digunakan secara luas untuk mengobati berbagai infeksi jamur pada kulit seperti kurap (tinea) dan panu.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 25.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all salep">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/topido.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Topido</h5>
+                    <small>Lidocain HCl & Hydrocortisone</small>
+                    <p>
+                      Salep kombinasi Lidokain HCl dan Hydrocortisone Acetate berfungsi ganda sebagai obat untuk wasir (hemoroid) dan fisura ani dengan cepat.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 75.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all salep">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/mupizen.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Mupizen</h5>
+                    <small>Mupirocin 2%</small>
+                    <p>
+                      antibiotik topikal yang digunakan untuk mengobati infeksi kulit bakteri, terutama yang disebabkan oleh Staphylococcus aureus (termasuk MRSA).
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 150.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all infus">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/dextrose 50.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Infus Dekstrosa 50%</h5>
+                    <small>Infus Hipertonis</small>
+                    <p>
+                      berfungsi sebagai sumber energi cepat dan efektif mengatasi kondisi hipoglikemia akut (kadar gula darah yang sangat rendah).
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 35.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all infus">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/dextrose 20.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Infus Dekstrosa 20%</h5>
+                    <small>Infus Hipertonis</small>
+                    <p>
+                      larutan infus hipertonik yang berfungsi sebagai sumber kalori (energi) dan cairan untuk mencegah atau mengobati dehidrasi dan hipoglikemia.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 35.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all infus">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/dextrose 10.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Infus Dekstrosa 10%</h5>
+                    <small>Infus Hipertonis</small>
+                    <p>
+                      larutan infus hipertonik yang berfungsi sebagai sumber karbohidrat untuk mencegah atau mengobati hipoglikemia, dehidrasi, atau ketoasidosis.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 35.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all infus">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/nacl 10.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Infus NaCl 10%</h5>
+                    <small>Infus Hipertonis</small>
+                    <p>
+                      larutan infus dengan konsentrasi garam yang sangat tinggi (hipertonik) untuk mengobati kondisi hiponatremia berat dan mengoreksi kehilangan garam.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 35.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all infus">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/nacl 7,5%.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Infus NaCl 7.5%</h5>
+                    <small>Infus Hipertonis</small>
+                    <p>
+                      larutan infus hipertonik yang sangat pekat, khusus digunakan dalam kondisi klinis darurat seperti cedera otak traumatik.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 75.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all infus">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/nacl 5%.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Infus NaCl 5%</h5>
+                    <small>Infus Hipertonis</small>
+                    <p>
+                      larutan infus dengan konsentrasi garam hipertonik yang berfungsi untuk mengoreksi defisit garam pada pasien dengan hiponatremia.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 45.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all infus">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/nacl 3%.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Infus NaCl 3%</h5>
+                    <small>Infus Hipertonis</small>
+                    <p>
+                      Larutan infus dengan konsentrasi garam hipertonik untuk mengobati hiponatremia simtomatik akut dan kondisi yang butuh peningkatan osmolaritas.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 100.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all infus">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/nacldeks.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Infus NaCl 3% + Dekstrosa 5%</h5>
+                    <small>Infus Hipertonis</small>
+                    <p>
+                      cairan hipertonik khusus yang berfungsi ganda untuk mengoreksi hiponatremia akut sambil menyediakan suplai energi (glukosa) yang cepat.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 120.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all infus">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/albumin 25.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Albumin 5%</h5>
+                    <small>Infus Hipertonis</small>
+                    <p>
+                      cairan infus koloid yang mengandung protein utama dalam darah manusia berfungsi untuk mengembalikan volume plasma darah.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 950.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all infus">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/manitol 20%.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Manitol 20%</h5>
+                    <small>Infus Hipertonis</small>
+                    <p>
+                      larutan infus yang termasuk dalam golongan diuretik osmotik, berfungsi utama untuk mengurangi tekanan intrakranial (TIK).
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 75.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all sirup">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/droximune.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Droximune</h5>
+                    <small>Cefadroxil Monohydrate</small>
+                    <p>
+                      antibiotik oral dari golongan Sefalosporin generasi pertama yang berfungsi untuk mengobati infeksi bakteri pada saluran pernapasan.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 70.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all sirup">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/thiamed.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Thiamed</h5>
+                    <small>Thiamphenicol</small>
+                    <p>
+                      antibiotik spektrum luas yang efektif untuk mengobati berbagai infeksi bakteri, termasuk demam tifoid (tipes).
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 35.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all sirup">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Fiximed.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Fiximed</h5>
+                    <small>Cefixime Trihydrate</small>
+                    <p>
+                      antibiotik spektrum luas generasi ketiga yang sangat efektif untuk mengobati berbagai infeksi bakteri serius seperti ISK dan tifoid.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 75.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all sirup">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/amonelox.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Amonelox</h5>
+                    <small>Amoxicilin</small>
+                    <p>
+                      antibiotik spektrum luas yang termasuk dalam golongan penisilin, berfungsi untuk mengobati berbagai infeksi bakteri umum.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 25.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all sirup">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/cefadroxil.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Cefamol</h5>
+                    <small>Cefadroxil</small>
+                    <p>
+                      antibiotik oral dari golongan Sefalosporin generasi pertama yang berfungsi untuk mengobati infeksi bakteri pada saluran pernapasan dan kulit.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 70.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all sirup">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/SIRUP_PARCETOL-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Parcetol Sirup</h5>
+                    <small>Paracetamol</small>
+                    <p>
+                      obat analgesik (pereda nyeri) dan antipiretik (penurun panas) yang bekerja dengan cara mempengaruhi pusat pengatur suhu di otak.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 27.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all sirup">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/COFEXA-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Cofexa</h5>
+                    <small>Dextromethorphan HBr & CTM</small>
+                    <p>
+                      Sirup kombinasi Dextromethorphan HBr dan Chlorpheniramine Maleate adalah obat yang berfungsi ganda sebagai antitusif dan antihistamin.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 24.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all sirup">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/AMBAROXOL_SIRUP-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Ambaroxol</h5>
+                    <small>Ambroxol HCl</small>
+                    <p>
+                      obat mukolitik (pengencer dahak) yang bekerja dengan cara memecah serat dahak agar menjadi lebih encer dan mudah dikeluarkan.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 15.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all sirup">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/VITAGROW_SYRUP_FIX-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Vitagrow</h5>
+                    <small>Multivitamin</small>
+                    <p>
+                      suplemen yang mengandung kombinasi berbagai vitamin dan mineral esensial, berfungsi untuk membantu memenuhi kebutuhan nutrisi.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 18.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all sirup">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/PREGNACARE_FIX-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Pregnacare</h5>
+                    <small>Suplemen Kehamilan</small>
+                    <p>
+                      suplemen esensial kehamilan yang berfungsi untuk mencegah dan mengatasi anemia pada ibu hamil serta mendukung pembentukan sel darah merah.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 45.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Injeksi_Single_Dose_Tranexamic_Acid_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Tranexamic Acid</h5>
+                    <small>Injeksi Single Dose</small>
+                    <p>
+                      obat antifibrinolitik yang bekerja menghambat penguraian bekuan darah, efektif digunakan untuk menghentikan atau mencegah perdarahan.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 80.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Injeksi_Single_Dose_Ondansetron_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Ondansentron HCL</h5>
+                    <small>Injeksi Single Dose</small>
+                    <p>
+                      obat antiemetik yang bekerja sebagai antagonis reseptor serotonin, berfungsi untuk mencegah dan mengobati mual serta muntah berat.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 78.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Injeksi_Single_Dose_Ketorolac_Trimethamine_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Ketorolac Trimethamine</h5>
+                    <small>Injeksi Single Dose</small>
+                    <p>
+                      obat analgesik kuat golongan NSAID yang digunakan untuk penatalaksanaan nyeri akut sedang hingga berat, terutama nyeri pascaoperasi.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 20.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Injeksi_Rekonstitusi_Vit_B_Kompleks_Fix-removebg-preview (2).png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Vitamin B Kompleks</h5>
+                    <small>Injeksi Single Dose</small>
+                    <p>
+                      Sediaan yang mengandung dosis tinggi vitamin B1, B6, dan B12 yang diberikan untuk mengatasi kerusakan saraf tepi (neuropati).
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 100.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Injeksi_Rekonstitusi_Gentamicin_Sulfat_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Gentamicin Sulfat</h5>
+                    <small>Injeksi Single Dose</small>
+                    <p>
+                      antibiotik golongan aminoglikosida yang digunakan untuk mengobati infeksi bakteri Gram-negatif serius, termasuk infeksi saluran kemih.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 60.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/injeksi dexamethasone sodium phosphate.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Dexamethasone <br>Sodium Phosphate</h5>
+                    <small>Injeksi Multiple Dose</small>
+                    <p>
+                      Solusi kortikosteroid steril yang kuat, dikemas untuk penggunaan berulang, berfungsi cepat meredakan peradangan parah, alergi akut, dan menekan respons imun tubuh.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 180.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/injeksi ephinephrine.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Epinephrine</h5>
+                    <small>Injeksi Multiple Dose</small>
+                    <p>
+                      larutan kuat yang bertindak cepat untuk menangani reaksi alergi parah (anafilaksis) dan meningkatkan tekanan darah, serta digunakan untuk resusitasi jantung dan bronkospasme akut.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 250.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/injeksi epirubicin hcl.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Epirubicin HCl</h5>
+                    <small>Injeksi Multiple Dose</small>
+                    <p>
+                      bat kemoterapi sitotoksik (anti-kanker) yang diberikan secara intravena untuk mengobati berbagai jenis kanker, termasuk kanker payudara dan lambung.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 650.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/injeksi flumazenil.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Flumazenil</h5>
+                    <small>Injeksi Multiple Dose</small>
+                    <p>
+                      antagonis benzodiazepin yang diberikan secara intravena untuk membalikkan efek sedatif yang disebabkan oleh obat golongan benzodiazepin, baik saat overdosis maupun setelah prosedur anestesi.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 200.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/injeksi lidocaine ephinephrine.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Lidocaine HCl 1% <br>Epinephrine</h5>
+                    <small>Injeksi Multiple Dose</small>
+                    <p>
+                      olusi kombinasi yang berfungsi sebagai anestesi lokal kuat (Lidocaine $\text{HCl}$) untuk mematikan rasa pada area tertentu sebelum prosedur medis minor, sekaligus mengandung Epinephrine untuk menyempitkan pembuluh darah guna memperpanjang durasi efek anestesi dan meminimalkan pendarahan.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 80.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksiterekonstitusi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Omperazole_INjeksi_SIngle_Dose_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Omeprazole</h5>
+                    <small>Injeksi Multiple Dose Terekonstitusi</small>
+                    <p>
+                      obat golongan penghambat pompa proton (PPI) yang bekerja dengan cara menghambat produksi asam lambung secara kuat dan efektif.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 15.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksiterekonstitusi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Ceftriaxone_Injeksi_Single_Dose_FIx-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Ceftriaxone</h5>
+                    <small>Injeksi Multiple Dose Terekonstitusi</small>
+                    <p>
+                      antibiotik spektrum luas yang sangat poten dan digunakan untuk mengobati infeksi bakteri serius pada berbagai sistem tubuh.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 15.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksiterekonstitusi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Injeksi_Rekonstitusi_Meropenem_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Meropenem</h5>
+                    <small>Injeksi Multiple Dose Terekonstitusi</small>
+                    <p>
+                      antibiotik spektrum luas yang sangat poten dan digunakan untuk mengobati infeksi bakteri berat dan resisten.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 120.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksiterekonstitusi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Injeksi_Rekonstitusi_Amoxicillin_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Amoxicilin</h5>
+                    <small>Injeksi Multiple Dose Terekonstitusi</small>
+                    <p>
+                      antibiotik spektrum luas yang digunakan untuk mengobati berbagai infeksi bakteri, terutama saat pasien tidak dapat menerima pengobatan oral.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 8.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all injeksiterekonstitusi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Injeksi_Rekonstitusi_Methylprednisolone_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Methylprednisolone</h5>
+                    <small>Sodium Succinate</small>
+                    <p>
+                      obat kortikosteroid sistemik yang sangat kuat, bekerja sebagai anti-inflamasi dan imunosupresan untuk mengatasi kondisi alergi parah.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 30.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all kapsul">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Kapsul_Doxycycline_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Doxycycline Hyclate</h5>
+                    <small>Kapsul</small>
+                    <p>
+                      antibiotik berspektrum luas golongan tetrasiklin yang digunakan untuk mengobati berbagai infeksi bakteri, seperti infeksi pada saluran pernapasan.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 8.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all kapsul">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Kapsul_Omeprazole_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Omeprazole</h5>
+                    <small>Kapsul</small>
+                    <p>
+                      obat golongan penghambat pompa proton (PPI) yang bekerja dengan cara menghambat produksi asam lambung.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 6.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all kapsul">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Kapsul_Omeprazole_Dagang_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Omevera</h5>
+                    <small>Kapsul</small>
+                    <p>
+                      obat golongan penghambat pompa proton (PPI) yang bekerja dengan cara menghambat produksi asam lambung.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 25.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all tablet">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Kapsul_Ketoconazole_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Ketoconazole</h5>
+                    <small>Tablet</small>
+                    <p>
+                      obat antijamur golongan azole yang bekerja dengan menghambat pertumbuhan jamur, digunakan untuk mengobati infeksi jamur sistemik.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 12.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all tablet">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Tablet_Konven_Paracetamol_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Paracetamol</h5>
+                    <small>Tablet</small>
+                    <p>
+                      obat analgesik (pereda nyeri) dan antipiretik (penurun demam) yang bekerja dengan menghambat zat kimia pemicu nyeri di otak.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 5.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all tablet">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Tablet_Antasida_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Antasida DOEN</h5>
+                    <small>Tablet Kunyah</small>
+                    <p>
+                      berfungsi untuk menetralkan asam lambung secara cepat, sehingga meredakan gejala sakit maag, perut kembung.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 5.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all tablet">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Tablet_Konvensional_neuralgin_fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Neurovera</h5>
+                    <small>Tablet</small>
+                    <p>
+                      obat kombinasi yang mengandung Metamizole dan Vitamin B Kompleks (B1, B6, B12), berfungsi untuk meredakan nyeri sedang hingga berat.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 18.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all tablet">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Tablet_Catopril_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Captoprile</h5>
+                    <small>Tablet</small>
+                    <p>
+                      obat antihipertensi yang bekerja dengan cara melebarkan pembuluh darah dan mengurangi retensi cairan.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 7.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all tablet">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Tablet_Konven_Amlodipine_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Amlovera</h5>
+                    <small>Amlodipine</small>
+                    <p>
+                      obat antihipertensi yang bekerja dengan cara melebarkan pembuluh darah (vasodilatasi).
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 80.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all kaplet">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Kapsul_Amoxicillin_FIx-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Amoxicilin</h5>
+                    <small>Kaplet</small>
+                    <p>
+                      antibiotik golongan penisilin berspektrum luas yang bekerja dengan menghambat pembentukan dinding sel bakteri.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 5.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all kaplet">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Kaplet_Cetirizine_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Cetrizine HCl</h5>
+                    <small>Kaplet</small>
+                    <p>
+                      obat antihistamin generasi kedua yang bekerja cepat untuk memblokir histamin, digunakan secara efektif untuk meredakan gejala-gejala alergi.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 7.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all kaplet">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Kaplet_Ibuprofen_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Ibuprofen</h5>
+                    <small>Kaplet</small>
+                    <p>
+                      obat golongan NSAID yang berfungsi sebagai analgesik (pereda nyeri), antipiretik (penurun demam), dan anti-inflamasi.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 8.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all kaplet">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Kaplet_metformin_FIx-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Metformin HCl</h5>
+                    <small>Kaplet</small>
+                    <p>
+                      obat antidiabetes golongan biguanide yang berfungsi untuk menurunkan kadar gula darah dengan cara mengurangi produksi glukosa oleh hati.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 7.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all kaplet">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/kaplet paracetamol.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Paracetamol</h5>
+                    <small>Kaplet</small>
+                    <p>
+                      obat pereda nyeri ringan hingga sedang dan penurun demam (analgesik dan antipiretik).
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 7.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all kaplet">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/kaplet mavenavera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Mefenavera</h5>
+                    <small>Mefenamic Acid</small>
+                    <p>
+                      obat pereda nyeri ringan hingga sedang dan penurun demam (analgesik dan antipiretik).
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 7.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all gel">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Gel_Ketoprofen_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Ketromav</h5>
+                    <small>Ketoprofen Gel</small>
+                    <p>
+                      Gel analgesik anti-inflamasi yang diformulasikan untuk meredakan nyeri otot, sendi, serta pembengkakan akibat cedera ringan atau rematik.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 25.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all gel">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Gel_Lidocaine_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Mavacaine</h5>
+                    <small>Lidocainum & Cetrimide</small>
+                    <p>
+                      Gel khusus wasir dengan aksi ganda yang ampuh meredakan rasa nyeri dan gatal seketika, sekaligus mempercepat penyembuhan jaringan.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 65.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all gel">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Gel_Diklofenak_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Mavera Emulgel</h5>
+                    <small>Diclofenac diethylammonium</small>
+                    <p>
+                      Gel anti-inflamasi yang menyerap cepat ke dalam kulit untuk meredakan peradangan, mengurangi pembengkakan, serta menghilangkan rasa nyeri.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 50.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all gel">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Gel_Ketoconazole_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Mavazole Gel</h5>
+                    <small>Ketoconazole 2%</small>
+                    <p>
+                      Gel antijamur spektrum luas yang diformulasikan khusus untuk membasmi infeksi jamur kulit seperti panu dan dermatitis seboroik.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 25.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all gel">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Gel_Dexpanthenol_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Mavederm Gel</h5>
+                    <small>Dexpanthenol</small>
+                    <p>
+                      Gel perbaikan kulit yang menyejukkan dan tidak lengket, bekerja efektif melembapkan kulit kering serta mempercepat regenerasi sel.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 35.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all tetes">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Tetes_Mata_Ciprofloxacin_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Ciprovera</h5>
+                    <small>Ciprofloxacin HCl</small>
+                    <p>
+                      Larutan tetes mata antibiotik steril yang bekerja efektif membasmi bakteri penyebab infeksi mata akut seperti konjungtivitis.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 15.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all tetes">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Tetes_Mata_Tobramicin_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Tobravera</h5>
+                    <small>Tobramycin</small>
+                    <p>
+                      Larutan tetes mata antibiotik steril yang diformulasikan khusus untuk mengatasi infeksi bakteri pada mata bagian luar.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 30.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all tetes">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Tetes_Mata_Ofloxacin_fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Ofloxacin</h5>
+                    <small>Ofloxacin 0.3%</small>
+                    <p>
+                      Tetes mata antibiotik spektrum luas yang bekerja cepat menghentikan pertumbuhan bakteri penyebab infeksi mata berat.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 45.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all tetes">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Tetes_Mata_Sodium_Hyaluronate_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Trehavera</h5>
+                    <small>Sodium Hyaluronate 0.18%</small>
+                    <p>
+                      Tetes mata pelumas intensif dengan viskositas optimal yang memberikan kelembapan tahan lama untuk mengatasi gejala mata kering.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 60.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all tetes">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Tetes_Mata_Timolol_Fix-removebg-preview.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>CoVera</h5>
+                    <small>Timolol 0.5%</small>
+                    <p>
+                      Tetes mata steril golongan beta-blocker yang bekerja efektif menurunkan tekanan cairan dalam bola mata (tekanan intraokular).
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 45.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all bedak">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/collamine.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Collamine</h5>
+                    <small>Collagen Powder</small>
+                    <p>
+                      bubuk kolagen murni bioaktif yang dirancang khusus untuk mempercepat penyembuhan luka akut dan kronis.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 185.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all bedak">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/fasheal.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Fasheal</h5>
+                    <small>Silk Protein & Asiacotide Complex</small>
+                    <p>
+                      Bedak tabur steril dengan paduan Silk Protein dan Asiaticoside yang berfungsi mempercepat penyembuhan luka sekaligus mencegah pembentukan bekas luka permanen.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 145.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all bedak">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/asicalmed.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Asicalmed</h5>
+                    <small>Salycilic Acid 1%</small>
+                    <p>
+                      Bedak tabur steril dengan kandungan Salicylic Acid 1% yang berfungsi sebagai antiseptik dan keratolitik ringan untuk meredakan gatal, mengatasi biang keringat, serta mencegah infeksi jamur pada kulit.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 35.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all bedak">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/netracin.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Netracin</h5>
+                    <small>Neomycin Sulphate <br>Bacitracin</small>
+                    <p>
+                      Bedak antibiotik steril dengan kombinasi ganda Neomycin Sulfate dan Bacitracin yang bekerja sinergis membasmi bakteri gram-positif dan gram-negatif untuk mencegah serta mengobati infeksi pada luka lecet, luka sayat, maupun luka bakar ringan.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 30.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all bedak">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/sulfinin.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Sulfinin</h5>
+                    <small>Sulfanilamide<br>Magnesium Oxyde</small>
+                    <p>
+                      Bedak tabur antibiotik steril dengan kombinasi Sulfanilamide dan Magnesium Oxide yang berfungsi efektif untuk mengeringkan luka basah atau bernanah sekaligus mencegah dan mematikan infeksi bakteri.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 25.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all mata">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/salep mata allevera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Allevera</h5>
+                    <small>Dexamethasone sodium phosphate<br>Neomycin Sulfate <br>Polymycin B Sulfate</small>
+                    <p>
+                      kombinasi obat yang digunakan untuk mengobati infeksi bakteri pada mata yang disertai peradangan, di mana Dexamethasone berfungsi sebagai anti-inflamasi, sementara Neomycin Sulfate dan Polymyxin B Sulfate bertindak sebagai antibiotik untuk membasmi bakteri.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 35.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all mata">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/salep mata dexvera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Dexvera</h5>
+                    <small>Tobramycin<br>Dexamethasone</small>
+                    <p>
+                      kombinasi antibiotik (Tobramycin) dan kortikosteroid (Dexamethasone) yang diresepkan untuk mengobati peradangan mata yang responsif terhadap steroid dan infeksi bakteri superfisial.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 80.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all mata">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/salep mata dovera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Dovera</h5>
+                    <small>Hydrocortisone acetate 0.5%<br>Chloramphenicol 0.2%</small>
+                    <p>
+                      kombinasi obat yang digunakan untuk meredakan peradangan (Hydrocortisone Acetate) yang disertai dengan infeksi bakteri (Kloramfenikol) pada area mata atau telinga.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 30.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all mata">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/salep mata eravera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>eravera</h5>
+                    <small>Eritromisin</small>
+                    <p>
+                      antibiotik topikal yang digunakan secara luas untuk mengobati infeksi bakteri pada mata, seperti konjungtivitis dan pencegahan oftalmia neonatorum, dan efektif membunuh berbagai jenis bakteri sensitif.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 20.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all mata">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/salep mata erlavera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Erlavera</h5>
+                    <small>Cloramphenicol</small>
+                    <p>
+                      antibiotik spektrum luas yang umum digunakan untuk mengobati infeksi bakteri pada mata, seperti konjungtivitis dan infeksi kornea, karena kemampuannya membunuh berbagai jenis bakteri penyebab infeksi mata.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 8.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all mata">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/salep mata garavera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Garavera</h5>
+                    <small>Gentamicin Sulfate</small>
+                    <p>
+                      antibiotik topikal golongan aminoglikosida yang sangat efektif digunakan untuk mengobati infeksi bakteri mata superfisial yang disebabkan oleh berbagai bakteri Gram-negatif.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 10.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all mata">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/salep mata terravera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Terravera</h5>
+                    <small>Oxytetracycline hydrochloride<br>Polymyxin B sulfate</small>
+                    <p>
+                      kombinasi antibiotik topikal yang efektif digunakan untuk mengobati infeksi bakteri pada mata, di mana Oxytetracycline sebagai agen spektrum luas dan Polymyxin B khusus melawan bakteri Gram-negatif tertentu.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 15.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all mata">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/salep mata tobrevera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Tobrevera</h5>
+                    <small>Tobramycin</small>
+                    <p>
+                      antibiotik topikal golongan aminoglikosida yang ampuh dan digunakan untuk mengobati infeksi bakteri mata superfisial seperti konjungtivitis dan blefaritis, karena kemampuannya melawan spektrum luas bakteri Gram-negatif.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 35.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all mata">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/salep mata zovera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Zovera</h5>
+                    <small>Asiklovir</small>
+                    <p>
+                      obat antivirus yang khusus digunakan untuk mengobati infeksi mata yang disebabkan oleh virus Herpes Simplex (seperti keratitis herpetik), dengan cara menghambat replikasi virus.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 45.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all mata">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/Salep mata sovera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Sovera</h5>
+                    <small>Hydrocortisone acetate 0.5%<br>Chloramphenicol 0.2%</small>
+                    <p>
+                      formulasi yang digunakan untuk mengobati peradangan ringan pada mata yang disertai infeksi bakteri, di mana Hydrocortisone meredakan bengkak dan gatal, sementara Chloramphenicol melawan pertumbuhan bakteri.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 30.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all intranasal">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/intranasal afvera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Afvera</h5>
+                    <small>Oxymetazoline HCl</small>
+                    <p>
+                      dekongestan hidung yang bekerja cepat dengan menyempitkan pembuluh darah di saluran hidung, digunakan untuk meredakan hidung tersumbat yang disebabkan oleh pilek, alergi, atau sinusitis.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 45.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all intranasal">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/intranasal azelvera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Azelvera</h5>
+                    <small>Azelastine HCl</small>
+                    <p>
+                      antihistamin topikal yang bekerja cepat dan lama, digunakan untuk meredakan gejala rinitis alergi musiman maupun sepanjang tahun (seperti hidung berair, bersin, dan gatal) dengan memblokir zat histamin.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 100.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all intranasal">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/intranasal ciliavera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Ciliavera</h5>
+                    <small>Oxymetazoline HCl 0.05%</small>
+                    <p>
+                      dekongestan hidung yang bekerja cepat dengan menyempitkan pembuluh darah di saluran hidung, digunakan untuk meredakan hidung tersumbat yang disebabkan oleh pilek, alergi, atau sinusitis.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 60.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all intranasal">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/intranasal flovera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Flovera</h5>
+                    <small>Momethasone fluroate monohydrate</small>
+                    <p>
+                      kortikosteroid topikal yang digunakan untuk mencegah dan mengobati gejala rinitis alergi musiman dan sepanjang tahun (seperti peradangan, hidung tersumbat, dan gatal) dengan mengurangi peradangan di saluran hidung.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 150.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all intranasal">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/intranasal stevera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Stevera</h5>
+                    <small>Sea water microdiffusion</small>
+                    <p>
+                      larutan isotonik atau hipertonik steril alami, yang digunakan untuk membersihkan, melembapkan, dan membantu mengurangi lendir di rongga hidung untuk menjaga kebersihan hidung harian atau meredakan gejala hidung tersumbat.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 55.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all serbuk">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/serbuk injeksi meropenem trihydrate.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Meropenem Trihydrate</h5>
+                    <small>Serbuk injeksi</small>
+                    <p>
+                      antibiotik spektrum sangat luas golongan karbapenem yang digunakan untuk mengobati infeksi bakteri serius dan mengancam jiwa (seperti pneumonia, meningitis, dan sepsis) di rumah sakit.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 200.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all serbuk">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/serbuk injeksi glauvera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Glauvera</h5>
+                    <small>Acetazolamide</small>
+                    <p>
+                      diuretik yang juga digunakan untuk menurunkan tekanan intraokular (glaukoma) dan tekanan intrakranial, serta sebagai pengobatan tambahan untuk edema dan alkalosis metabolik.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 85.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all serbuk">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/serbuk injeksi ceftriaxone.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Ceftriaxone-AFT</h5>
+                    <small>Ceftriaxone</small>
+                    <p>
+                      antibiotik spektrum luas golongan sefalosporin generasi ketiga yang digunakan untuk mengobati infeksi bakteri berat pada berbagai bagian tubuh termasuk infeksi saluran pernapasan, kulit, tulang, sendi, dan sepsis.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 30.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all serbuk">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/serbuk injeksi cefotaxime.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Cefotaxime</h5>
+                    <small>Serbuk injeksi</small>
+                    <p>
+                      antibiotik spektrum luas golongan sefalosporin generasi ketiga yang digunakan untuk mengobati berbagai infeksi bakteri serius, seperti infeksi saluran pernapasan, saluran kemih, sepsis, dan meningitis.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 45.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all serbuk">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/serbuk injeksi ampicilin dan sulbactam.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Ampicilin Sulbactam</h5>
+                    <small>Serbuk injeksi</small>
+                    <p>
+                      kombinasi antibiotik (Ampicillin) dengan penghambat beta-laktamase (Sulbactam) yang digunakan untuk mengobati infeksi bakteri yang lebih kompleks, termasuk yang disebabkan oleh bakteri penghasil enzim penghancur antibiotik.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 60.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all suspensi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/suspensi bismolvera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Bismolvera</h5>
+                    <small>Bismuth Salisilate</small>
+                    <p>
+                      obat yang digunakan untuk meredakan gejala gangguan pencernaan ringan seperti diare, mual, sakit perut, dan perut kembung dengan cara melapisi saluran pencernaan dan memiliki efek antisekretori serta antimikroba ringan.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 55.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+          <div class="col-sm-6 col-lg-4 all suspensi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/suspensi calavera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Calavera</h5>
+                    <small>Calamine<br>Zinc Oxide<br>Dyphenhidramine HCl</small>
+                    <p>
+                      losion topikal yang digunakan untuk meredakan gatal, menyejukkan, dan melindungi kulit dari iritasi ringan, biang keringat, atau gigitan serangga.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 25.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+           <div class="col-sm-6 col-lg-4 all suspensi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/suspensi fenvera.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Fenvera</h5>
+                    <small>Ibuprofen</small>
+                    <p>
+                      Obat Anti-inflamasi Non-Steroid (OAINS) yang umum digunakan untuk meredakan demam, nyeri ringan hingga sedang (seperti sakit kepala, sakit gigi, dan nyeri otot), serta mengurangi peradangan.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 15.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+           <div class="col-sm-6 col-lg-4 all suspensi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/suspensi polycole.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Polycole</h5>
+                    <small>Simethicone<br>Aluminium hydroxide<br>Magnesium hydroxide</small>
+                    <p>
+                      obat antasida yang digunakan untuk meredakan gejala sakit maag, tukak lambung, dan esofagitis.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 15.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+           <div class="col-sm-6 col-lg-4 all suspensi">
+            <div class="box">
+                <div class="img-box">
+                  <img src="images/suspensi procole.png" alt="">
+                </div>
+                <div class="detail-box">
+                  <div>
+                    <h5>Procole</h5>
+                    <small>Hydrotalcite<br>Magnesium hydroxide<br>Aluminium hydroxide<br>Simethicone</small>
+                    <p>
+                      obat maag empat aksi yang menetralkan asam lambung dan mengurangi kembung atau gas.
+                    </p>
+                  </div>
+                  <div class="options">
+                    <h6>Rp 22.000</h6>
+                    <a href="book.html" class="cart_btn"><i class="fa fa-shopping-cart"></i></a>
+                  </div>
+                </div>
+            </div>
+          </div>
+
+
+
+
+
+
+
+
+        
+        </div>
+      </div>
+
+      <div class="btn-box">
+        <a href="">
+          View More
+        </a>
+      </div>
+    </div>
+  </section>
+  <footer class="footer_section">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 footer-col">
+          <div class="footer_contact">
+            <h4>
+              Contact Us
+            </h4>
+            <div class="contact_link_box">
+              <a href="">
+                <i class="fa fa-map-marker" aria-hidden="true"></i>
+                <span>
+                  Location
+                </span>
+              </a>
+              <a href="">
+                <i class="fa fa-phone" aria-hidden="true"></i>
+                <span>
+                  Call +01 1234567890
+                </span>
+              </a>
+              <a href="">
+                <i class="fa fa-envelope" aria-hidden="true"></i>
+                <span>
+                  demo@gmail.com
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 footer-col">
+          <div class="footer_detail">
+            <a href="" class="footer-logo">
+              Mavera Pharma
+            </a>
+            <p>
+              Solusi kesehatan terpercaya.
+            </p>
+            <div class="footer_social">
+              <a href="">
+                <i class="fa fa-facebook" aria-hidden="true"></i>
+              </a>
+              <a href="">
+                <i class="fa fa-twitter" aria-hidden="true"></i>
+              </a>
+              <a href="">
+                <i class="fa fa-linkedin" aria-hidden="true"></i>
+              </a>
+              <a href="">
+                <i class="fa fa-instagram" aria-hidden="true"></i>
+              </a>
+              <a href="">
+                <i class="fa fa-pinterest" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 footer-col">
+          <h4>
+            Opening Hours
+          </h4>
+          <p>
+            Everyday
+          </p>
+          <p>
+            10.00 Am - 10.00 Pm
+          </p>
+        </div>
+      </div>
+      <div class="footer-info">
+        <p>
+          &copy; <span id="displayYear"></span> All Rights Reserved By
+          <a href="#">Mavera Pharma</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  <script src="https://unpkg.com/isotope-layout@3.0.4/dist/isotope.pkgd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+  <script src="js/custom.js"></script>
+
+</body>
+
+</html>

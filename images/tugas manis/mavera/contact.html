@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Mavera Pharma</title>
+    
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <style>
+        /* Custom styles to simulate the original look and feel */
+        .bg-box {
+            /* Gambar Background Restoran Baru (menggunakan PicSum sebagai contoh) */
+            background-image: url('images/bg_contact.jpg'); /* Ganti URL ini dengan foto latar belakang restoran Anda */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            min-height: 50vh; /* Make the background area visible */
+            position: relative;
+        }
+
+        .bg-overlay {
+            /* Dark overlay for better text contrast */
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 1;
+        }
+
+        .hero_area {
+            position: relative;
+        }
+
+        /* Styling for the contact details block */
+        .contact-card {
+            background-color: #ffffff; /* White background */
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        .contact-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Custom color palette changed to Soft Pink */
+        /* Updated hex codes for soft pink palette */
+        .custom-red { color: #fbbee7; } /* Soft Pink (Main) */
+        .bg-custom-red { background-color: #fbbee7; } /* Soft Pink (Main) */
+        .hover\:bg-custom-red-dark:hover { background-color: #fbbee7; } /* Slightly Darker Pink for hover */
+
+        /* Ensuring navbar text is above the overlay */
+        .header_section {
+            position: relative;
+            z-index: 10; 
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100 font-sans">
+
+    <div class="hero_area">
+        <div class="bg-box absolute inset-0">
+            <div class="bg-overlay"></div>
+        </div>
+
+        <!-- Header Section -->
+        <header class="header_section">
+            <div class="container mx-auto px-4 py-4">
+                <nav class="flex items-center justify-between">
+                    <a class="navbar-brand relative z-10" href="index.html">
+                        <span class="text-3xl font-bold custom-red flex items-center space-x-2">
+                            <img src="images/logo.png" alt="Mavera Pharma Logo" class="h-8 w-auto">
+                            Mavera Pharma
+                        </span>
+                    </a>
+                    <div class="hidden lg:flex items-center space-x-8 text-white relative z-10">
+                        <a class="hover:text-custom-red transition duration-300" href="index.html">Home</a>
+                        <a class="hover:text-custom-red transition duration-300" href="about.html">About</a>
+                        <a class="text-custom-red font-semibold" href="product.html">Product</a>
+                        <a class="hover:text-custom-red transition duration-300" href="contact.html">Contact</a>
+                        
+                        <div class="flex items-center space-x-4 ml-8">
+                            <a href="#" class="text-white hover:text-custom-red transition duration-300" title="User Account">
+                                <i class="fa fa-user" aria-hidden="true"></i>
+                            </a>
+                            <a class="text-white hover:text-custom-red transition duration-300" href="#" title="Shopping Cart">
+                                <!-- Cart SVG from original code -->
+                                <svg class="w-6 h-6 fill-current" viewBox="0 0 456.029 456.029" xml:space="preserve">
+                                    <path d="M345.6,338.862c-29.184,0-53.248,23.552-53.248,53.248c0,29.184,23.552,53.248,53.248,53.248c29.184,0,53.248-23.552,53.248-53.248C398.336,362.926,374.784,338.862,345.6,338.862z" />
+                                    <path d="M439.296,84.91c-1.024,0-2.56-0.512-4.096-0.512H112.64l-5.12-34.304C104.448,27.566,84.992,10.67,61.952,10.67H20.48C9.216,10.67,0,19.886,0,31.15c0,11.264,9.216,20.48,20.48,20.48h41.472c2.56,0,4.608,2.048,5.12,4.608l31.744,216.064c4.096,27.136,27.648,47.616,55.296,47.616h212.992c26.624,0,49.664-18.944,55.296-45.056l33.28-166.4C457.728,97.71,450.56,86.958,439.296,84.91z" />
+                                    <path d="M215.04,389.55c-1.024-28.16-24.576-50.688-52.736-50.688c-29.696,1.536-52.224,26.112-51.2,55.296c1.024,28.16,24.064,50.688,52.224,50.688h1.024C193.536,443.31,216.576,418.734,215.04,389.55z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="order_online bg-custom-red px-4 py-2 rounded-full text-gray-900 font-semibold hover:bg-custom-red-dark transition duration-300">
+                                Order Online
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Simplified Mobile Button for demo -->
+                    <button class="lg:hidden text-white relative z-10 text-xl">
+                        <i class="fa fa-bars"></i>
+                    </button>
+                </nav>
+            </div>
+        </header>
+        <!-- End Header Section -->
+        
+        <!-- Page Title -->
+        <div class="relative z-10 pt-20 pb-16 text-center">
+            <h1 class="text-6xl font-extrabold text-white tracking-wider">
+                Contact Us
+            </h1>
+        </div>
+    </div>
+
+    <!-- Contact Information Section -->
+    <div class="container mx-auto px-4 py-16 -mt-32 relative z-20">
+        <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            
+            <!-- Contact Card 1: Location -->
+            <div class="contact-card p-6 flex flex-col items-center justify-center">
+                <i class="fa fa-map-marker-alt text-4xl custom-red mb-3"></i>
+                <h4 class="text-xl font-bold text-gray-800 mb-2">Location</h4>
+                <p class="text-gray-600">
+                    Ilir Timur II, Palembang
+                </p>
+                <a href="https://maps.app.goo.gl/gzhUGi3jjDk4Gnn18" target="_blank" class="mt-3 text-sm font-medium custom-red hover:underline">View Map</a>
+            </div>
+
+            <!-- Contact Card 2: Call Center -->
+            <div class="contact-card p-6 flex flex-col items-center justify-center">
+                <i class="fa fa-phone-alt text-4xl custom-red mb-3"></i>
+                <h4 class="text-xl font-bold text-gray-800 mb-2">Call Center</h4>
+                <!-- Nomor Telepon Fungsional -->
+                <a href="tel:+6287782334733" class="text-gray-600 hover:text-custom-red transition duration-300">
+                    +62 877-8233-4733
+                </a>
+                <!-- Tombol CTA Telepon Fungsional -->
+                <a href="tel:+6287782334733" class="mt-3 text-sm font-medium custom-red hover:underline">Call Now</a>
+            </div>
+
+            <!-- Contact Card 3: Email -->
+            <div class="contact-card p-6 flex flex-col items-center justify-center">
+                <i class="fa fa-envelope text-4xl custom-red mb-3"></i>
+                <h4 class="text-xl font-bold text-gray-800 mb-2">Email</h4>
+                <!-- Email Fungsional -->
+                <a href="mailto:maverapharma@gmail.com" class="text-gray-600 hover:text-custom-red transition duration-300">
+                    maverapharma@gmail.com
+                </a>
+                <!-- Tombol CTA Email Fungsional & Disinkronkan -->
+                <a href="mailto:maverapharma@gmail.com" class="mt-3 text-sm font-medium custom-red hover:underline">Send an Email</a>
+            </div>
+        </div>
+
+        <!-- Google Map Embedded -->
+        <div class="mt-16 bg-white rounded-xl shadow-lg overflow-hidden">
+            <h3 class="text-2xl font-bold text-gray-800 p-6 border-b">Our Location</h3>
+            <!-- Example of an embedded map (uses a public Google Maps embed URL) -->
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31876.000130216227!2d104.76798934232038!3d-2.9586657591165095!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e3b7657a1fb0dd9%3A0x114f7545d15e05a8!2sIlir%20Timur%20II%2C%20Palembang%20City%2C%20South%20Sumatra!5e0!3m2!1sen!2sid!4v1763203008808!5m2!1sen!2sid"
+                width="100%"
+                height="450"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+        </div>
+    </div>
+    <!-- End Contact Information Section -->
+
+
+    <!-- Footer Section -->
+    <footer class="bg-gray-800 pt-16 pb-8 text-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                
+                <!-- Contact Info Column -->
+                <div class="footer_contact">
+                    <h4 class="text-2xl font-bold mb-4">Contact Us</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <i class="fa fa-map-marker-alt text-custom-red mt-1 mr-3"></i>
+                            <!-- Tautan Map -->
+                            <a href="https://maps.app.goo.gl/example" target="_blank" class="text-gray-400 hover:text-custom-red transition duration-300">Ilir Timur II, Palembang</a>
+                        </div>
+                        <!-- Tautan Telepon Fungsional -->
+                        <a href="tel:+6287782334733" class="flex items-start hover:text-custom-red transition duration-300">
+                            <i class="fa fa-phone text-custom-red mt-1 mr-3"></i>
+                            <span class="text-gray-400 hover:text-custom-red">Call +62 877-8233-4733</span>
+                        </a>
+                        <!-- Tautan Email Fungsional -->
+                        <a href="mailto:maverapharma@gmail.com" class="flex items-start hover:text-custom-red transition duration-300">
+                            <i class="fa fa-envelope text-custom-red mt-1 mr-3"></i>
+                            <span class="text-gray-400 hover:text-custom-red">maverapharma@gmail.com</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Detail & Social Column -->
+                <div class="footer_detail">
+                    <!-- Brand name updated for consistency -->
+                    <a href="#" class="text-3xl font-bold custom-red mb-4 inline-block">Mavera Pharma</a>
+                    <p class="text-gray-400 mb-6 text-sm">
+                        Necessary, making this the first true generator on the Internet. It uses a dictionary of over 200 Latin words.
+                    </p>
+                </div>
+
+                <!-- Opening Hours Column -->
+                <div class="footer-col">
+                    <h4 class="text-2xl font-bold mb-4">Opening Hours</h4>
+                    <p class="text-gray-400">Everyday</p>
+                    <p class="text-custom-red font-semibold text-lg">10.00 Am - 10.00 Pm</p>
+                </div>
+            </div>
+
+            <div class="footer-info border-t border-gray-700 mt-10 pt-6 text-center text-sm text-gray-500">
+                <p>
+                    &copy; 2025 All Rights Reserved By <a href="#" class="hover:text-custom-red">Mavera Pharma</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+    <!-- End Footer Section -->
+
+    <!-- Placeholder for custom JS functionality (like dynamic year update) -->
+    <script>
+        document.getElementById('displayYear').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
